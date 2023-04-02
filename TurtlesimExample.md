@@ -61,3 +61,11 @@ If everything was sucessfull you should see something like:
 
 ## Visualizing Time Series variables
 ![timeseries](https://user-images.githubusercontent.com/4839159/229363581-40879502-8b93-4a9e-b9a4-bfd70800411b.gif)
+
+## Visualizing Meter Graphic variables
+
+This kind of graphic should be useful in order to compare values, for example: desired _vs_ current.
+
+You also might find it useful in order to help visualizing variables that oscillate around zero value.
+
+![metergraphic](https://user-images.githubusercontent.com/4839159/229364312-3007a00d-fb20-4030-a008-b0367bf303e8.gif)
