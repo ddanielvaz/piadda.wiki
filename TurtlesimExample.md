@@ -55,3 +55,7 @@ Open your preferred browser (firefox, chrome) and access the url <http://127.0.0
 If everything was sucessfull you should see something like:
 
 ![image](https://user-images.githubusercontent.com/4839159/229323917-afcf22b7-9ccf-4190-b965-49b5177792ef.png)
+
+## Visualizing a XY Map
+![teste](https://user-images.githubusercontent.com/4839159/229324363-598483cd-d427-4298-bb0c-749087f87363.gif)
+
