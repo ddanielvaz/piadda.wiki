@@ -59,3 +59,5 @@ If everything was sucessfull you should see something like:
 ## Visualizing a XY Map
 ![teste](https://user-images.githubusercontent.com/4839159/229324363-598483cd-d427-4298-bb0c-749087f87363.gif)
 
+## Visualizing Time Series variables
+![timeseries](https://user-images.githubusercontent.com/4839159/229363581-40879502-8b93-4a9e-b9a4-bfd70800411b.gif)
